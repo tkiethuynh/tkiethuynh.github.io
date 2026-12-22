@@ -6,25 +6,31 @@ code,
 pre {
   font-family: $code-font-family;
 }
+
 code {
-  padding: .25em .5em;
-  font-size: .8rem;
+  padding: .15em .4em;
+  font-size: .82rem;
   background-color: $code-background-color;
+  color: var(--code-color);
   border-radius: 3px;
 }
+
 pre {
   display: block;
   margin-top: 0;
   margin-bottom: 1rem;
   padding: 1rem;
-  font-size: .8rem;
-  line-height: 1.4;
+  font-size: .82rem;
+  line-height: 1.5;
   white-space: pre;
-  white-space: pre-wrap;
-  word-break: break-all;
-  word-wrap: break-word;
+  overflow-x: auto;
+  word-break: normal;
+  word-wrap: normal;
   background-color: $code-background-color;
+  color: var(--code-color);
+  border-radius: 6px;
 }
+
 pre code {
   padding: 0;
   font-size: 100%;
@@ -32,19 +38,63 @@ pre code {
   background-color: transparent;
 }
 
-/* Horizontal code overflow fix */
-pre.highlight {
-  white-space: pre;
-  overflow-x: auto;
+.highlight {
+  margin-bottom: 1.25rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background-color: $code-background-color;
 }
 
-/* Pygments via Jekyll */
-.highlight {
-  margin-bottom: 1rem;
-  border-radius: 4px;
-}
 .highlight pre {
   margin-bottom: 0;
+  border-radius: 6px;
+}
+
+/* Copy code button */
+.code-block-wrap {
+  position: relative;
+}
+
+.copy-code-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  font-family: $sans-serif-font-family;
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  color: var(--muted-color);
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.copy-code-btn:hover {
+  opacity: 1;
+  color: var(--link-color);
+  border-color: var(--muted-color);
+}
+
+.copy-code-btn.copied {
+  color: #16a34a;
+  border-color: #16a34a;
+  opacity: 1;
+}
+
+/* Dark mode syntax highlighting readability overrides */
+[data-theme="dark"] .highlight {
+  .c, .cm, .c1, .cs { color: #8b949e; }
+  .k, .kd, .kn, .kp, .kr, .kt { color: #ff7b72; }
+  .s, .sb, .sc, .sd, .s2, .se, .sh, .si, .sx, .sr, .s1, .ss { color: #a5d6ff; }
+  .m, .mf, .mh, .mi, .mo, .il { color: #79c0ff; }
+  .na, .nb, .nc, .nf, .nn { color: #d2a8ff; }
+  .o, .ow { color: #ff7b72; }
+  .nt { color: #7ee787; }
+  .err { color: #ffa198; background-color: transparent; }
+  .p, .n, .nv { color: #e4e4e7; }
 }
 
 /* Gist via GitHub Pages */

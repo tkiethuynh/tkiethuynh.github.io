@@ -20,9 +20,11 @@ permalink:           /:title
 plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           'Robot Here'
-description:	       'a blog of robotics'
+title:               'Robot Here'
+description:         'robotics, homelab & hardware notes'
 author:              'Kiet Huynh'
+url:                 'https://blog.001060.xyz'
+baseurl:             ''
 
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:

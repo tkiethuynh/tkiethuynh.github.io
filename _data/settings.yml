@@ -1,15 +1,19 @@
-# Change 'comments' to true for Disqus comments
-disqus:
-  comments: false
-  disqus_shortname: 'https-lenpaul-github-io-lagrange'
+# GitHub Discussions comments via Giscus (https://giscus.app)
+giscus:
+  enabled: true
+  repo: 'tkiethuynh/tkiethuynh.github.io'
+  repo_id: 'MDEwOlJlcG9zaXRvcnkzNzk5NDYzNDQ='
+  category: 'Announcements'
+  category_id: 'DIC_kwDOFqWFaM4DOIHt'
 
 # If you are not using Google Analytics, please change 'google-ID' to an empty string
 google-ID: 'G-YWQC6F2ZCD'
 
 menu:
-- {name: 'About',   url: 'about.html'}
-- {name: 'Writing', url: 'writing.html'}
-- {name: 'Contact', url: 'contact.html'}
+- {name: 'About',    url: 'about.html'}
+- {name: 'Writing',  url: 'writing.html'}
+- {name: 'Projects', url: 'projects.html'}
+- {name: 'Contact',  url: 'contact.html'}
 
 # Available social icons are powered by Font Awesome, so you can use any icon that they offer
 social:

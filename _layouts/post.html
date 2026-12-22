@@ -5,10 +5,21 @@ layout: default
 <h1>
   {{ page.title }}
 </h1>
-{% if page.image %}
-  <img src="{{ site.github.url }}/assets/img/{{ page.image }}">
+{% if page.tags.size > 0 %}
+  <div class="post-tags">
+    {% for tag in page.tags %}
+      <a class="tag-pill" href="{{ '/writing.html' | relative_url }}?tag={{ tag | uri_escape }}">#{{ tag }}</a>
+    {% endfor %}
+  </div>
 {% endif %}
-<article>
+{% if page.image %}
+  <img class="post-hero" src="{{ site.github.url }}/assets/img/{{ page.image }}" alt="{{ page.title | escape }}">
+{% endif %}
+<details id="post-toc" class="post-toc" hidden>
+  <summary>Contents</summary>
+  <nav id="post-toc-nav" aria-label="Table of contents"></nav>
+</details>
+<article class="post-article">
   {{ content }}
 </article>
 {% if site.hide_post_date != true %}
@@ -20,6 +31,6 @@ layout: default
 {% if site.hide_related_posts != true %}
   {% include related-posts.html %}
 {% endif %}
-{% if site.data.settings.disqus.comments %}
-  {% include disqus.html %}
+{% if site.data.settings.giscus.enabled %}
+  {% include giscus.html %}
 {% endif %}

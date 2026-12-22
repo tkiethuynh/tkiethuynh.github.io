@@ -2,7 +2,7 @@
 layout: post
 title: "Slam Toolkit"
 categories: journal
-tags: [documentation]
+tags: [robotics, slam, documentation]
 image: awesome-slam.jpg
 ---
  
