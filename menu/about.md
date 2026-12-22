@@ -12,4 +12,4 @@ This is my personal engineering notebook for write-ups on whatever I'm building 
 - **Homelab & Networking**: self-hosted infrastructure, policy routing, Cloudflare tooling, and automation
 - **Hardware & Embedded Linux**: ARM devices, mainline kernels, postmarketOS ports, and reverse-engineering consumer hardware
 
-Most of the code behind these notes lives on [GitHub](https://github.com/tkiethuynh) — browse the highlights on the [Projects](/projects.html) page.
+Most of the code behind these notes lives on [GitHub](https://github.com/tkiethuynh) — browse the highlights on the [Projects](/projects) page.

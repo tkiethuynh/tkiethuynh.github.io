@@ -8,7 +8,7 @@ layout: default
 {% if page.tags.size > 0 %}
   <div class="post-tags">
     {% for tag in page.tags %}
-      <a class="tag-pill" href="{{ '/writing.html' | relative_url }}?tag={{ tag | uri_escape }}">#{{ tag }}</a>
+      <a class="tag-pill" href="{{ '/writing' | relative_url }}?tag={{ tag | uri_escape }}">#{{ tag }}</a>
     {% endfor %}
   </div>
 {% endif %}
