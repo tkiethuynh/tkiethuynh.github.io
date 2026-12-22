@@ -4,36 +4,24 @@ title: Projects
 permalink: /projects
 ---
 
-A selection of open-source projects across robotics, reinforcement learning, homelab networking, and embedded hardware.
+Open-source projects across robotics, homelab networking, embedded Linux, and small utilities.
 
 <div class="projects-grid">
   <div class="project-card">
-    <h3><a href="https://github.com/tkiethuynh/spinningup">Modernized Spinning Up in Deep RL</a></h3>
-    <p>OpenAI's classic Deep RL curriculum updated for Python 3.10–3.13, Gymnasium (MuJoCo v5, Box2D, Atari), PyTorch 2.x, and TF 2 / Keras 3.</p>
-    <div class="project-tags"><span class="tag-pill-sm">#rl</span><span class="tag-pill-sm">#pytorch</span><span class="tag-pill-sm">#mujoco</span></div>
-  </div>
-
-  <div class="project-card">
-    <h3><a href="https://github.com/tkiethuynh/rotary-pendulum">rotary-pendulum</a></h3>
-    <p>Simulation and physical build of a rotary inverted pendulum for control and RL experiments.</p>
-    <div class="project-tags"><span class="tag-pill-sm">#robotics</span><span class="tag-pill-sm">#control</span></div>
-  </div>
-
-  <div class="project-card">
-    <h3><a href="https://github.com/tkiethuynh/HackoogleMini">HackoogleMini</a></h3>
-    <p>Software-only shell access research on Google Home Mini Gen 1 — Chrome/92 CVE-2021-30563, Cast registry MITM, Magellan SQLite RCE, and YAFFS2 exploit.</p>
-    <div class="project-tags"><span class="tag-pill-sm">#hardware</span><span class="tag-pill-sm">#security</span></div>
-  </div>
-
-  <div class="project-card">
-    <h3><a href="https://github.com/tkiethuynh/spoofoogle">spoofoogle</a></h3>
-    <p>Experimental local voice assistant for Google Home Mini Gen 1 &amp; Nest Mini Gen 2 using Whisper, Piper, Home Assistant, and Codex CLI.</p>
-    <div class="project-tags"><span class="tag-pill-sm">#hardware</span><span class="tag-pill-sm">#voice</span></div>
+    <h3><a href="https://github.com/tkiethuynh/amr">amr</a></h3>
+    <p>Autonomous mobile robot workspace: Jetson Nano ROS 2, YOLO26n TensorRT, and Isaac Lab simulation.</p>
+    <div class="project-tags"><span class="tag-pill-sm">#robotics</span><span class="tag-pill-sm">#ros2</span><span class="tag-pill-sm">#isaac-lab</span></div>
   </div>
 
   <div class="project-card">
     <h3><a href="https://github.com/tkiethuynh/wg-domain-router-asuswrt">wg-domain-router-asuswrt</a></h3>
     <p>Domain &amp; CIDR WireGuard policy-routing manager for Asuswrt-Merlin with WebUI, amtm integration, and CLI.</p>
+    <div class="project-tags"><span class="tag-pill-sm">#homelab</span><span class="tag-pill-sm">#networking</span></div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/tkiethuynh/zapret-asuswrt">zapret-asuswrt</a></h3>
+    <p>Zapret (<code>nfqws</code>) DPI-bypass integration for Asuswrt-Merlin routers with WebUI, amtm, and ipset management.</p>
     <div class="project-tags"><span class="tag-pill-sm">#homelab</span><span class="tag-pill-sm">#networking</span></div>
   </div>
 
@@ -44,15 +32,37 @@ A selection of open-source projects across robotics, reinforcement learning, hom
   </div>
 
   <div class="project-card">
-    <h3><a href="https://github.com/tkiethuynh/AutoMorph">AutoMorph</a></h3>
-    <p>Self-hosted tool for automatically patching and distributing Android packages, built on Morphe Desktop.</p>
-    <div class="project-tags"><span class="tag-pill-sm">#homelab</span><span class="tag-pill-sm">#android</span></div>
+    <h3><a href="https://github.com/tkiethuynh/asuswrt-rtsp-bridge">asuswrt-rtsp-bridge</a></h3>
+    <p>RTSP bridge utilities for Asuswrt-Merlin routers.</p>
+    <div class="project-tags"><span class="tag-pill-sm">#homelab</span><span class="tag-pill-sm">#rtsp</span></div>
   </div>
 
   <div class="project-card">
-    <h3><a href="https://github.com/tkiethuynh/zalo-tg">zalo-tg</a></h3>
-    <p>Bidirectional message bridge between Zalo and Telegram in TypeScript on Node.js.</p>
-    <div class="project-tags"><span class="tag-pill-sm">#homelab</span><span class="tag-pill-sm">#typescript</span></div>
+    <h3><a href="https://github.com/tkiethuynh/inkmeter">inkmeter</a></h3>
+    <p>E-ink meter display firmware written in C++.</p>
+    <div class="project-tags"><span class="tag-pill-sm">#hardware</span><span class="tag-pill-sm">#cpp</span></div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/tkiethuynh/vozfilter">vozfilter</a></h3>
+    <p>Browser utility to hide threads and comments on voz.vn containing clickbait journalism phrases.</p>
+    <div class="project-tags"><span class="tag-pill-sm">#utility</span></div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/tkiethuynh/slackdump">slackdump</a></h3>
+    <p>Containerized Slack workspace archiving setup using <code>slackdump</code>.</p>
+    <div class="project-tags"><span class="tag-pill-sm">#homelab</span><span class="tag-pill-sm">#docker</span></div>
+  </div>
+</div>
+
+## Maintained Forks
+
+<div class="projects-grid">
+  <div class="project-card">
+    <h3><a href="https://github.com/tkiethuynh/spinningup">Modernized Spinning Up in Deep RL</a></h3>
+    <p>Fork of OpenAI's Spinning Up updated for Python 3.10–3.13, Gymnasium (MuJoCo v5, Box2D, Atari), PyTorch 2.x, and TF 2 / Keras 3.</p>
+    <div class="project-tags"><span class="tag-pill-sm">#rl</span><span class="tag-pill-sm">#pytorch</span><span class="tag-pill-sm">#fork</span></div>
   </div>
 </div>
 
