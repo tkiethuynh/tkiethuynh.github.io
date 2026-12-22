@@ -11,7 +11,7 @@ OpenAI's **Spinning Up in Deep RL** remains one of the clearest educational code
 **[Spinning Up in Deep RL (Modernized) — `v0.3.3`](https://github.com/tkiethuynh/spinningup)** brings the curriculum to **Python 3.10–3.13**, **Gymnasium (`>=1.0.0`)** (open-source MuJoCo `v5`, Box2D, and bundled `ale-py` Atari), **PyTorch 2.10**, and **TensorFlow 2.20 / Keras 3** while preserving OpenAI's short, standalone, heavily annotated algorithm files.
 
 - **Repository**: [`github.com/tkiethuynh/spinningup`](https://github.com/tkiethuynh/spinningup) (Latest release: [`v0.3.3`](https://github.com/tkiethuynh/spinningup/releases/tag/v0.3.3))
-- **Documentation**: [`tkiethuynh.github.io/spinningup/`](https://tkiethuynh.github.io/spinningup/)
+- **Documentation**: [`blog.001060.xyz/spinningup/`](https://blog.001060.xyz/spinningup/)
 
 ## What Was Modernized
 
