@@ -4,7 +4,7 @@ title: Projects
 permalink: /projects
 ---
 
-Open-source projects across robotics, homelab networking, embedded Linux, and small utilities.
+Open-source projects across robotics, homelab networking, and embedded Linux.
 
 <div class="projects-grid">
   <div class="project-card">
@@ -32,27 +32,9 @@ Open-source projects across robotics, homelab networking, embedded Linux, and sm
   </div>
 
   <div class="project-card">
-    <h3><a href="https://github.com/tkiethuynh/asuswrt-rtsp-bridge">asuswrt-rtsp-bridge</a></h3>
-    <p>RTSP bridge utilities for Asuswrt-Merlin routers.</p>
-    <div class="project-tags"><span class="tag-pill-sm">#homelab</span><span class="tag-pill-sm">#rtsp</span></div>
-  </div>
-
-  <div class="project-card">
     <h3><a href="https://github.com/tkiethuynh/inkmeter">inkmeter</a></h3>
     <p>E-ink meter display firmware written in C++.</p>
     <div class="project-tags"><span class="tag-pill-sm">#hardware</span><span class="tag-pill-sm">#cpp</span></div>
-  </div>
-
-  <div class="project-card">
-    <h3><a href="https://github.com/tkiethuynh/vozfilter">vozfilter</a></h3>
-    <p>Browser utility to hide threads and comments on voz.vn containing clickbait journalism phrases.</p>
-    <div class="project-tags"><span class="tag-pill-sm">#utility</span></div>
-  </div>
-
-  <div class="project-card">
-    <h3><a href="https://github.com/tkiethuynh/slackdump">slackdump</a></h3>
-    <p>Containerized Slack workspace archiving setup using <code>slackdump</code>.</p>
-    <div class="project-tags"><span class="tag-pill-sm">#homelab</span><span class="tag-pill-sm">#docker</span></div>
   </div>
 </div>
 
