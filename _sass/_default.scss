@@ -51,6 +51,18 @@
   margin-left: 0.4rem;
 }
 
+@media (max-width: $elements-responsive-width) {
+  .header {
+    margin-bottom: 1.75rem;
+  }
+  .header-subtitle {
+    display: block;
+    margin-left: 0;
+    margin-top: 2px;
+    font-size: 0.9rem;
+  }
+}
+
 /*
   Menu
 */
@@ -109,6 +121,18 @@
   color: var(--link-color);
   border-color: var(--muted-color);
   background-color: var(--surface-color);
+}
+
+.theme-toggle .fa-sun-o {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .fa-moon-o {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .fa-sun-o {
+  display: inline-block;
 }
 
 /*

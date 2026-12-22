@@ -7,10 +7,6 @@
       try { localStorage.setItem('theme', theme); } catch (e) {}
     }
     if (toggleBtn) {
-      var icon = toggleBtn.querySelector('i');
-      if (icon) {
-        icon.className = theme === 'dark' ? 'fa fa-sun-o' : 'fa fa-moon-o';
-      }
       toggleBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
       toggleBtn.setAttribute('title', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
     }
