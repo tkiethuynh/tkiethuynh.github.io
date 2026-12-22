@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="880" height="420" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="440" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Where to Go After Spinning Up</text>
+  <text x="440" y="59" text-anchor="middle" font-size="12.5" fill="#64748b">Pick the branch that matches your robot and hardware</text>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round">
+    <path d="M225 225 C270 225, 265 118, 315 118"/>
+    <path d="M225 225 C270 225, 265 225, 315 225"/>
+    <path d="M225 225 C270 225, 265 332, 315 332"/>
+    <path d="M555 118 C590 118, 590 118, 615 118"/>
+    <path d="M555 225 C590 225, 590 225, 615 225"/>
+    <path d="M555 332 C590 332, 590 332, 615 332"/>
+  </g>
+
+  <!-- Arrowheads -->
+  <g fill="#94a3b8">
+    <polygon points="315,118 307,113 307,123"/>
+    <polygon points="315,225 307,220 307,230"/>
+    <polygon points="315,332 307,327 307,337"/>
+    <polygon points="615,118 607,113 607,123"/>
+    <polygon points="615,225 607,220 607,230"/>
+    <polygon points="615,332 607,327 607,337"/>
+  </g>
+
+  <!-- Left: Spinning Up Core -->
+  <rect x="30" y="150" width="195" height="150" rx="12" fill="#0f766e"/>
+  <text x="127" y="183" text-anchor="middle" font-size="11" font-weight="600" fill="#99f6e4" letter-spacing="0.8">CHAPTER 1: FOUNDATIONS</text>
+  <text x="127" y="210" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Spinning Up</text>
+  <text x="127" y="236" text-anchor="middle" font-size="12" fill="#ccfbf1">PPO · SAC · TD3 · TRPO</text>
+  <text x="127" y="256" text-anchor="middle" font-size="12" fill="#ccfbf1">CartPole · Pendulum</text>
+  <text x="127" y="276" text-anchor="middle" font-size="12" fill="#ccfbf1">HalfCheetah · Hopper</text>
+
+  <!-- Column 2: Next-Step Frameworks -->
+  <!-- Row 1: MuJoCo -->
+  <rect x="315" y="80" width="240" height="76" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <rect x="315" y="80" width="7" height="76" rx="3" fill="#0284c7"/>
+  <text x="336" y="106" font-size="14" font-weight="700" fill="#0f172a">MuJoCo Playground</text>
+  <text x="336" y="126" font-size="11.5" fill="#475569">Clean GPU MuJoCo tasks + Menagerie</text>
+  <text x="336" y="143" font-size="11" fill="#0284c7" font-weight="600">Best direct jump from Spinning Up</text>
+
+  <!-- Row 2: Isaac Lab -->
+  <rect x="315" y="187" width="240" height="76" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+  <rect x="315" y="187" width="7" height="76" rx="3" fill="#7c3aed"/>
+  <text x="336" y="213" font-size="14" font-weight="700" fill="#0f172a">Isaac Lab + RSL-RL</text>
+  <text x="336" y="233" font-size="11.5" fill="#475569">1000s of parallel robots on RTX GPU</text>
+  <text x="336" y="250" font-size="11" fill="#7c3aed" font-weight="600">+ fan-ziqi/robot_lab for real bots</text>
+
+  <!-- Row 3: CleanRL -->
+  <rect x="315" y="294" width="240" height="76" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+  <rect x="315" y="294" width="7" height="76" rx="3" fill="#d97706"/>
+  <text x="336" y="320" font-size="14" font-weight="700" fill="#0f172a">CleanRL</text>
+  <text x="336" y="340" font-size="11.5" fill="#475569">Single-file RL + production tricks</text>
+  <text x="336" y="357" font-size="11" fill="#d97706" font-weight="600">Obs norm · vec envs · value clip</text>
+
+  <!-- Column 3: Real Robots -->
+  <!-- Row 1: Open Duck / MicroDuck -->
+  <rect x="615" y="80" width="235" height="76" rx="10" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.5"/>
+  <text x="633" y="106" font-size="13.5" font-weight="700" fill="#0c4a6e">MicroDuck / Mini-Bipeds</text>
+  <text x="633" y="126" font-size="11.5" fill="#334155">Open_Duck_Playground</text>
+  <text x="633" y="143" font-size="11" fill="#64748b">Train in MuJoCo, walk on your desk</text>
+
+  <!-- Row 2: Unitree -->
+  <rect x="615" y="187" width="235" height="76" rx="10" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.5"/>
+  <text x="633" y="213" font-size="13.5" font-weight="700" fill="#4c1d95">Quadrupeds &amp; Humanoids</text>
+  <text x="633" y="233" font-size="11.5" fill="#334155">unitree_rl_lab (Go2, G1, H1)</text>
+  <text x="633" y="250" font-size="11" fill="#64748b">Sim-to-real locomotion templates</text>
+
+  <!-- Row 3: Arms / LeRobot -->
+  <rect x="615" y="294" width="235" height="76" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+  <text x="633" y="320" font-size="13.5" font-weight="700" fill="#78350f">Low-Cost Robot Arms</text>
+  <text x="633" y="340" font-size="11.5" fill="#334155">LeRobot (SO-100 / SO-101 / Aloha)</text>
+  <text x="633" y="357" font-size="11" fill="#64748b">Imitation learning: ACT · Diffusion · VLA</text>
+
+  <!-- Footer -->
+  <text x="440" y="399" text-anchor="middle" font-size="11" fill="#94a3b8">tkiethuynh.github.io  ·  Robot Here</text>
+</svg>
